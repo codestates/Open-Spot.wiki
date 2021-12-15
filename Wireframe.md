@@ -139,7 +139,7 @@
 <br>
 
 <details>
-<summary>Modal - Client & Business Map Menu/summary>
+<summary>Modal - Client & Business Map Menu</summary>
 <div>
 
 ![My First Board](https://user-images.githubusercontent.com/85025833/146239465-bb1104d6-76ed-4f9f-a403-5b7c99b585b3.jpg)
@@ -149,7 +149,7 @@
 <br>
 
 <details>
-<summary>Modal - Client & Business Map Pin/summary>
+<summary>Modal - Client & Business Map Pin</summary>
 <div>
 
 ![My First Board (1)](https://user-images.githubusercontent.com/85025833/146239645-40637620-5ac5-4b93-93c2-8177e9bb0fe1.jpg)
