@@ -10,6 +10,6 @@
   - UI Design
   - Final App View
   - API
-  - FlowCahrt
+  - FlowChart
 
 - 기술 레퍼런스
