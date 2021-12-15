@@ -98,7 +98,7 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 ***
 * clientLogin
 
-### 파일 & 생성자 이름 - Pascal-case
+### 파일, 폴더 & 생성자 이름 - Pascal-case
 ***
 * ClientSide
 
