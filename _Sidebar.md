@@ -9,7 +9,7 @@
   - [Wireframe](https://github.com/codestates/Open-Spot/wiki/Wireframe)
   - UI Design
   - Final App View
-  - API
+  - [API](https://github.com/codestates/Open-Spot/wiki/API)
   - FlowChart
 
 - 기술 레퍼런스
