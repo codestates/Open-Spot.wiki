@@ -112,7 +112,7 @@
 <summary>Map - Guest Map</summary>
 <div>
 
-![My First Board (3)](https://user-images.githubusercontent.com/85025833/146235383-282c1dd4-cc27-4bba-8dff-22aef9f51e52.jpg)
+![My First Board (3)_모눈종이](https://user-images.githubusercontent.com/85025833/146235383-282c1dd4-cc27-4bba-8dff-22aef9f51e52.jpg)
 
 </div>
 </details>
