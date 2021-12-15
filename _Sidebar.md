@@ -3,7 +3,7 @@
   - Worklog
   - [Team Rule](https://github.com/codestates/Open-Spot/wiki/Team-Rule)
 - 기획
-  - Requirements
+  - [Requirements](https://github.com/codestates/Open-Spot/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Open-Spot/wiki/DB-Schema)
   - Prototype
   - Wireframe
