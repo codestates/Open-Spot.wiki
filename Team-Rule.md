@@ -5,5 +5,3 @@
 
 
 * 예시
-`Feat: Add get data api function
-!BREAKING CHANGE: change API arguments`
