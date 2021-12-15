@@ -4,7 +4,7 @@
   - [Team Rule](https://github.com/codestates/Open-Spot/wiki/Team-Rule)
 - 기획
   - Requirements
-  - DB schema
+  - [DB schema](https://github.com/codestates/Open-Spot/wiki/DB-Schema)
   - Prototype
   - Wireframe
   - UI Design
