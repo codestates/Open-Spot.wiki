@@ -31,7 +31,7 @@ Feat: Add get data api function
 
 <img width="911" alt="스크린샷 2021-12-15 오후 12 20 31" src="https://user-images.githubusercontent.com/85025833/146117987-95771144-ebc7-4c4f-bbdb-b13ad271160d.png">
 
-PR 형식
+## PR 형식
 ***
 
 * 코드 컨벤션을 잘 지켜주세요. 컨벤션 오류로 인한 불필요한 코멘트는 시간 낭비이기 때문에 지양하는 것이 좋습니다.
@@ -89,6 +89,7 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 - 그룹: `client`, `server`
 - 긴급도: `High`, `Middle`, `Low`
 ```
+
 ### 변수 이름 - Camel-case
 ***
 * clientLogin
