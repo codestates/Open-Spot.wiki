@@ -18,6 +18,10 @@ Feat: Add get data api function
 ## Lint 규칙
 ***
 
+* semistandard 를 따릅니다.
+* eslint-config-standardard 모듈을 사용한 semistandard
+
+
 ## 브랜치 이름 형식
 ***
 
