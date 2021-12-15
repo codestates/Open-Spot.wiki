@@ -1,7 +1,7 @@
 - 홈
 - 팀
   - Worklog
-  - Team Rule
+  - [Team Rule](https://github.com/codestates/Open-Spot/wiki/Team-Rule)
 - 기획
   - Requirements
   - DB schema
