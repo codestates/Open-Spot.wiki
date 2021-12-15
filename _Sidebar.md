@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/Open-Spot/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Open-Spot/wiki/DB-Schema)
   - Prototype
-  - Wireframe
+  - Wireframe(https://github.com/codestates/Open-Spot/wiki/Wireframe)
   - UI Design
   - Final App View
   - API
