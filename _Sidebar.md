@@ -9,7 +9,6 @@
 - #### 기획
   - [Requirements](https://github.com/codestates/Open-Spot/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Open-Spot/wiki/DB-Schema)
-  - Prototype
   - [Wireframe](https://github.com/codestates/Open-Spot/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/Open-Spot/wiki/UI-Design)
   - Final App View
