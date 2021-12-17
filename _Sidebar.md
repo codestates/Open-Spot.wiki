@@ -15,4 +15,4 @@
   - [FlowChart](https://github.com/codestates/Open-Spot/wiki/FlowChart)
 
 - #### 기술 레퍼런스
-  - [아키텍쳐](![아키텍쳐](https://user-images.githubusercontent.com/85025833/146519798-26d80bf1-c167-484c-bb24-2bda5d38484d.png))
+  - [아키텍쳐](https://github.com/codestates/Open-Spot/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
