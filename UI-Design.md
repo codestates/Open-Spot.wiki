@@ -98,7 +98,7 @@ MyPage
 <br>
 
 For client
---------
+-----------
 
 <br>
 
@@ -114,6 +114,7 @@ For client
 
 </div>
 </details>
+
 <br>
 
 <details>
@@ -128,6 +129,7 @@ For client
 
 </div>
 </details>
+
 <br>
 
 <details>
@@ -142,6 +144,7 @@ For client
 
 </div>
 </details>
+
 <br>
 
 <details>
@@ -156,10 +159,11 @@ For client
 
 </div>
 </details>
+
 <br>
 
 For business
-------------------------
+------------
 
 <br>
 
@@ -175,6 +179,7 @@ For business
 
 </div>
 </details>
+
 <br>
 
 <details>
@@ -189,6 +194,7 @@ For business
 
 </div>
 </details>
+
 <br>
 
 <details>
@@ -203,6 +209,7 @@ For business
 
 </div>
 </details>
+
 <br>
 
 <details>
@@ -217,21 +224,15 @@ For business
 
 </div>
 </details>
+
 <br>
 
 <details>
 <summary>Business store (private)</summary>
-<div>
-
-<br>
 
 ![MYPAGE_business_private_store](https://user-images.githubusercontent.com/80025242/146476743-dd3bfbdc-d27e-430d-8a53-2ff69a10d9df.png)
 
-<br>
-
-</div>
 </details>
-<br>
 
 </div>
 </details>
