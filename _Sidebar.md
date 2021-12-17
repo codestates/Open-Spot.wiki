@@ -2,7 +2,7 @@
 - #### 홈
 
 - #### 팀
-  - Worklog
+  - [Worklog](https://github.com/codestates/Open-Spot/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/Open-Spot/wiki/Team-Rule)
 - #### 기획
   - [Requirements](https://github.com/codestates/Open-Spot/wiki/Requirements)
