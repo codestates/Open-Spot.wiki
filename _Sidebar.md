@@ -9,7 +9,7 @@
   - [DB schema](https://github.com/codestates/Open-Spot/wiki/DB-Schema)
   - Prototype
   - [Wireframe](https://github.com/codestates/Open-Spot/wiki/Wireframe)
-  - UI Design
+  - [UI Design](https://github.com/codestates/Open-Spot/wiki/UI-Design)
   - Final App View
   - [API](https://github.com/codestates/Open-Spot/wiki/API)
   - FlowChart
