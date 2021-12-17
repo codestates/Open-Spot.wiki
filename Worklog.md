@@ -1,0 +1,72 @@
+<details>
+<summary>정채련</summary>
+<div markdown="1">
+
+- position: Front-End
+- github ID: [brian-free1](https://github.com/Brian-free1)
+- stack: React, Javascript, HTML, CSS, Redux, axios
+- contributions
+
+  -
+  -
+  -
+  -
+
+</div>
+</details>
+
+
+<details>
+<summary>이승연</summary>
+<div markdown="1">
+
+- position: Front-End
+- github ID: [ciocio97](https://github.com/ciocio97)
+- stack: React, Javascript, HTML, CSS, Redux, axios
+- contributions
+
+  -
+  -
+  -
+  -
+
+</div>
+</details>
+
+
+<details>
+<summary>김동운</summary>
+<div markdown="1">
+
+- position: Back-End
+- github ID: [PippasSong](https://github.com/PippasSong)
+- stack: mysql, express, sequelize
+- contributions
+
+  -
+  -
+  -
+  -
+
+</div>
+</details>
+
+
+<details>
+<summary>양재영</summary>
+<div markdown="1">
+
+- position: Back-End
+- github ID: [jyang510](https://github.com/jyang510)
+- stack: mysql, express, sequelize
+- contributions
+
+  -
+  -
+  -
+  -
+
+</div>
+</details>
+
+
