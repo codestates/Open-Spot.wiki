@@ -1,3 +1,6 @@
+HOME
+====
+
 <details>
 <summary>Home</summary>
 <div>
@@ -7,6 +10,9 @@
 </div>
 </details>
 <br>
+
+Client or Business
+==================
 
 <details>
 <summary>Client or Business</summary>
@@ -18,6 +24,9 @@
 </details>
 <br>
 
+Login
+=====
+
 <details>
 <summary>Client & Business LogIn</summary>
 <div>
@@ -28,6 +37,9 @@
 </details>
 <br>
 
+Signin
+======
+
 <details>
 <summary>Client & Business SignIn</summary>
 <div>
@@ -37,6 +49,9 @@
 </div>
 </details>
 <br>
+
+MyPage
+======
 
 <details>
 <summary>Client MyPage Info</summary>
@@ -107,6 +122,9 @@
 </div>
 </details>
 <br>
+
+Map
+===
 
 <details>
 <summary>Map - Guest Map</summary>
