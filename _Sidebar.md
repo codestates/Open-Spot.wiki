@@ -13,6 +13,6 @@
   - [UI Design](https://github.com/codestates/Open-Spot/wiki/UI-Design)
   - Final App View
   - [API](https://github.com/codestates/Open-Spot/wiki/API)
-  - FlowChart(https://github.com/codestates/Open-Spot/wiki/FlowChart)
+  - [FlowChart](https://github.com/codestates/Open-Spot/wiki/FlowChart)
 
 - #### 기술 레퍼런스
