@@ -1,6 +1,6 @@
 Swagger
 ========
-[Open-Spot-API](http://ec2-54-180-147-254.ap-northeast-2.compute.amazonaws.com/api-docs/#/)
+[Open-Spot-API](https://api.open-spot.tk/api-docs/)
 
 
 ## markers
