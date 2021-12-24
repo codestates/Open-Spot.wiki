@@ -47,13 +47,14 @@
 
 - position: Back-End
 - github ID: [PippasSong](https://github.com/PippasSong)
-- stack: mysql, express, sequelize
+- stack: mysql, express, sequelize, AWS
 - contributions
 
-  -
-  -
-  -
-  -
+  - API 구성, API 문서작성
+  - https 배포
+  - 초기 스키마 생성
+  - 로컬 유저 회원가입, 로그인, 로그아웃, 정보 수정 기능 구현
+  - 유저가 저장한 마커 조회 구현, 지도에 렌더링 구현
 
 </div>
 </details>
