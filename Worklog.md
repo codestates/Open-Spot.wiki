@@ -7,10 +7,12 @@
 - stack: React, Javascript, HTML, CSS, Redux, axios
 - contributions
 
-  - 
-  -
-  -
-  -
+  - 아이디어 기획
+  - Wire Frame 작성 (지도)
+  - UI 디자인 기획 (홈 / 로그인 / 회원가입 / 지도 )
+  - Flow Chart 기획
+  - 홈페이지 구조 구현
+  - 마이페이지 구조 구현
 
 </div>
 </details>
