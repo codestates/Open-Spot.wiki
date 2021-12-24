@@ -69,10 +69,10 @@
 - stack: mysql, express, sequelize
 - contributions
 
-  -
-  -
-  -
-  -
+  - API 구성, API 문서작성 및 수정
+  - Oauth 2.0을 활용한 네이버, 구글, 카카오 로그인 구현
+  - 회원 탈퇴 기능 구현
+  - mysql event를 활용한 2년 지난 가게 지도에서 삭제 구현  
 
 </div>
 </details>
