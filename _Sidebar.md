@@ -1,6 +1,6 @@
 
 - #### 홈
-  - [Project Intro](https://github.com/codestates/Open-Spot/wiki)
+  - [Project Intro]()
 
 - #### 팀
   - [Worklog](https://github.com/codestates/Open-Spot/wiki/Worklog)
